@@ -1,0 +1,26 @@
+.admin-sidebar {
+    width: 20%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    padding-left: 40px;
+    height: 100vh;
+  }
+  
+  .admin-sidebar ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .admin-sidebar ul li {
+    margin: 20px 0;
+  }
+  
+  .admin-sidebar ul li a {
+    text-decoration: none;
+    color: #000000;
+  }
+  
+  .admin-sidebar ul li a.active {
+    font-weight: bold;
+  }
+  

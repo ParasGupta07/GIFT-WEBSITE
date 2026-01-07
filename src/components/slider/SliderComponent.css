@@ -1,0 +1,335 @@
+.slider-container {
+  width: 100%;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  background-color: #daccb2;
+  background: linear-gradient(45deg, #d6cbb6, #c2b293);
+  border-radius: 8px;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 1;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: all 0.5s ease;
+  width: 80px;
+  height: 80px;
+  background-color: #00000080;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.slick-prev {
+  left: 20px;
+}
+
+.slick-next {
+  right: 20px;
+}
+
+.slider-container:hover .slick-prev,
+.slider-container:hover .slick-next {
+  opacity: 1;
+}
+
+.slide {
+  position: relative;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  height: 450px;
+}
+
+.slide img {
+  border-radius: 8px;
+}
+
+.slide-1 img,
+.slide-3 img {
+  width: auto;
+  height: 94%;
+  position: absolute;
+  left: 0;
+  animation: float 5s infinite;
+}
+
+.slide-2 {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  position: relative;
+}
+
+.slide-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.slide-content {
+  position: absolute;
+  top: 50%;
+  right: 15%;
+  transform: translateY(-50%);
+  color: black;
+  font-size: 3vw;
+  font-weight: 700;
+  padding: 10px 20px;
+}
+
+.animated-box {
+  position: absolute;
+  width: 0;
+  height: 0;
+  background-color: #daccb2;
+  top: 20%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  opacity: 0;
+  transition: all 0.5s ease;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.animated-box.active {
+  width: 40%;
+  height: 50%;
+  opacity: 1;
+  transition: all 1s ease;
+  animation: float 5s infinite;
+}
+
+.box-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.box-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.box-content p {
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.text-effect,
+.text-effect-delayed {
+  border-left: 3px solid #b3585800;
+  padding-left: 25px;
+  transform: scaleY(0);
+  overflow: hidden;
+  animation: none;
+  color: black;
+}
+
+.text-effect.active,
+.text-effect-delayed.active {
+  animation: scale-up-border 0.5s forwards, slide-text-right 1s forwards;
+  color: black;
+}
+
+.text-effect .text-wrapper,
+.text-effect-delayed .text-wrapper,
+.text-effect .text-wrapper span,
+.text-effect-delayed .text-wrapper span {
+  display: block;
+  font-size: 4.1vw;
+}
+
+.text-effect .text-wrapper,
+.text-effect-delayed .text-wrapper {
+  transform: translateX(calc(-100% - 25px));
+}
+
+.text-effect.active .text-wrapper,
+.text-effect-delayed.active .text-wrapper {
+  animation: slide-text-right 1s forwards;
+}
+
+.text-effect-delayed.active .text-wrapper {
+  animation-delay: 1s;
+}
+
+.text-effect .text-wrapper span:last-child,
+.text-effect-delayed .text-wrapper span:last-child {
+  font-weight: 700;
+}
+
+.delayed-text {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.delayed-text.active {
+  animation: fadeIn 1s 0.5s forwards;
+}
+
+.additional-content {
+  margin-top: 20px;
+}
+
+.additional-content div {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+@keyframes scale-up-border {
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes slide-text-right {
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.shine {
+  font-size: 2vw;
+  font-weight: 900;
+  color: #b358584d;
+  background: #222;
+  background-image: -webkit-linear-gradient(
+    -40deg,
+    transparent 0%,
+    transparent 40%,
+    #fff 50%,
+    transparent 60%,
+    transparent 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-background-size: 200% 100%;
+  -webkit-animation: shine 3s infinite;
+  background-clip: text;
+  background-size: 200% 100%;
+  animation: shine 3s infinite;
+}
+
+.span-shine {
+  font-size: 1.5vw;
+  font-weight: 600;
+  margin-top: 30px;
+  letter-spacing: 3px;
+}
+
+@-webkit-keyframes shine {
+  0%,
+  100% {
+    background-position: -200px;
+  }
+  50% {
+    background-position: 200px;
+  }
+}
+
+@keyframes shine {
+  0%,
+  100% {
+    background-position: -200px;
+  }
+  50% {
+    background-position: 200px;
+  }
+}
+
+.slider-button {
+  font-family: "Poppins";
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 15px 50px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 30px;
+  transition: background-color 0.5s ease-in-out;
+  font-size: 1.2vw;
+  font-weight: 400;
+}
+
+.slider-button:hover {
+  background-color: #b35858;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .slide-1 img {
+    height: 90%;
+  }
+
+  .slide-3 img {
+    height: 70%;
+  }
+
+  .slide {
+    height: 250px;
+  }
+
+  .text-effect .text-wrapper,
+  .text-effect-delayed .text-wrapper,
+  .text-effect .text-wrapper span,
+  .text-effect-delayed .text-wrapper span {
+    font-size: 8.1vw;
+  }
+
+  .shine {
+    font-size: 6vw;
+    padding-left: 50px;
+    color: #3e08084d;
+  }
+
+  .slider-button {
+    padding: 10px 30px;
+    font-size: 4.2vw;
+    font-weight: 500;
+  }
+
+  .animated-box.active {
+    width: 60%;
+  }
+
+  .box-content h2 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .box-content p {
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .delayed-text.active {
+    animation: fadeIn 5s 0.5s forwards;
+  }
+}

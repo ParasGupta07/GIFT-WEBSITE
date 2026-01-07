@@ -1,0 +1,243 @@
+/* Homepage Container */
+.homepage-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5px;
+    margin: 0;
+    background-color: #f5f3f1;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Left Section */
+.left-section {
+    width: 24%;
+    padding: 10px;
+}
+
+.menu-box {
+    background-color: #FED2CC;
+    padding: 48px 35px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.menu-items {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-items li {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #e3aca5;
+}
+
+.menu-items li a {
+    text-decoration: none;
+    color: #b7776e;
+    font-size: 1.2vw;
+    transition: color 0.3s ease;
+    letter-spacing: 2px;
+}
+
+.menu-items li a:hover {
+    color: #b35858;
+}
+
+.left-icon-boxes{
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px;
+}
+
+.left-icon-box {
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.left-icon-box1, .left-icon-box2{
+    border-bottom: 2px dotted #b7776e61;
+}
+
+.left-icon-box img{
+    padding: 20px;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    background-color: #b35858;
+    transition: background-color 0.6s;
+    font-size: 2vw;
+    transition: border-radius 0.6s ease;
+}
+
+.left-icon-box1 img{
+    background-color: #D5DBE6;
+}
+
+.left-icon-box2 img{
+    background-color: #FBE6CE;
+}
+
+.left-icon-box3 img{
+    background-color: #FED2CC;
+}
+
+.left-icon-box h3 {
+    font-size: 1.4vw;
+    color: #000000cc;
+    margin-bottom: 10px;
+    transition: color 0.8s;
+}
+
+.left-icon-box p {
+    margin-top: 0;
+    font-size: 1.2vw;
+    color: #00000095;
+}
+
+.left-icon-box1:hover img {
+    background-color: #d5dbe68f;
+    border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+}
+
+.left-icon-box2:hover img {
+    background-color: #fbe6ce8f;
+    border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+}
+
+.left-icon-box3:hover img {
+    background-color: #fed2cc8f;
+    border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+}
+
+.left-icon-box:hover h3 {
+    color: #b7776e;
+}
+
+.left-extra-container{
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0;
+    margin: 20px 0;
+    text-align: center;
+    gap: 2px;
+    overflow: hidden;
+}
+
+.left-extra-container-heading{
+    font-size: 2vw;
+    font-weight: 500;
+}
+
+.left-extra-container-subheading{
+    font-size: 1vw;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.left-extra-container-image {
+    margin: 20px 0;
+    transition: transform 0.3s ease;
+}
+
+.left-extra-container-image:hover {
+    transform: scale(1.09);
+}
+
+.left-extra-container-content, .homepage-articles-more{
+    font-size: 1vw;
+    letter-spacing: 1px;
+    font-weight: 500;
+    margin-top: 10px;
+    text-decoration: underline dashed;
+}
+
+.homepage-articles-container{
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0;
+    margin: 20px 0;
+    text-align: center;
+    gap: 2px;
+}
+
+.homeproduct-articles-main-heading {
+    font-family: "Sacramento", Sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 4.8vw;
+    padding: 20px 0;
+}
+  
+.homeproduct-articles-main-heading span {
+    margin-top: -34px;
+    color: #00000063;
+}
+.homeproduct-first-article,  .homeproduct-second-article, .homeproduct-third-article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 2vw;
+    padding: 20px;
+}
+
+.homeproduct-m-article-heading{
+    font-size: 1.3vw;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.homeproduct-m-article-heading:hover{
+    color: #b7776e;
+}
+
+.homeproduct-m-article-1line{
+    display: flex;
+    flex-direction: row;
+    font-size: 1vw;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.homeproduct-m-article-1line span{
+    font-weight: 900;
+}
+
+.article-underline {
+    margin-top: -30px;
+    font-size: 2vw;
+    color: #00000063;
+}
+
+/* Right Section */
+.right-section {
+    width: 73%;
+    padding: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .homepage-container {
+        flex-direction: column-reverse;
+    }
+    
+    .left-section, .right-section {
+        width: 100%;
+        padding: 0px;
+    }
+    
+    .left-section{
+        padding-top: 10px;
+    }
+}

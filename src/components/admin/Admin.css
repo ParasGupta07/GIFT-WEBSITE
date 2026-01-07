@@ -1,0 +1,9 @@
+.admin-container {
+    display: flex;
+  }
+  
+  .admin-content {
+    width: 70%;
+    padding: 20px;
+  }
+  

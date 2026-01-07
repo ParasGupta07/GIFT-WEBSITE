@@ -1,0 +1,193 @@
+.homecase-container {
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    padding-bottom: 50px;
+}
+  
+  .homecase-main-heading {
+    font-family: "Sacramento", Sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 4.8vw;
+    padding: 20px 0;
+  }
+  
+  .homecase-main-heading span {
+    margin-top: -34px;
+    color: #00000063;
+  }
+
+
+.inner-homecase-card-article img {
+  display: block;
+  max-width: 100%;
+}
+
+.inner-homecase-container {
+  margin-inline: 1.5rem;
+  padding: 20px 0;
+}
+
+.inner-homecase-card-container {
+  display: grid;
+  row-gap: 3.5rem;
+}
+
+.inner-homecase-card-article {
+  position: relative;
+  overflow: hidden;
+}
+
+.inner-homecase-card-image {
+  width: 328px;
+}
+
+.inner-homecase-card-data {
+  width: 260px;
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 8px 24px #00000026;
+  border-radius: 1rem;
+  position: absolute;
+  bottom: -9rem;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  opacity: 0;
+  transition: opacity 1s 1s;
+  text-align: center;
+}
+
+.inner-homecase-card-description {
+  display: block;
+  font-size: .813rem;
+  margin-bottom: .25rem;
+}
+
+.inner-homecase-card-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #262626;
+  margin-bottom: .75rem;
+}
+
+.inner-homecase-card-button {
+  text-decoration: none;
+  font-size: .813rem;
+  font-weight: 500;
+  color: #b35858;
+}
+
+.inner-homecase-card-button:hover {
+  text-decoration: underline;
+}
+
+.inner-homecase-card-article:hover .inner-homecase-card-data {
+  animation: show-data 1s forwards;
+  opacity: 1;
+  transition: opacity .3s;
+}
+
+.inner-homecase-card-article:hover {
+  animation: remove-overflow 2s forwards;
+}
+
+.inner-homecase-card-article:not(:hover) {
+  animation: show-overflow 2s forwards;
+}
+
+.inner-homecase-card-article:not(:hover) .inner-homecase-card-data {
+  animation: remove-data 1s forwards;
+}
+
+/* Card animation */
+@keyframes show-data {
+  50% {
+    transform: translateY(-10rem);
+  }
+  100% {
+    transform: translateY(-7rem);
+  }
+}
+
+@keyframes remove-overflow {
+  to {
+    overflow: initial;
+  }
+}
+
+@keyframes remove-data {
+  0% {
+    transform: translateY(-7rem);
+  }
+  50% {
+    transform: translateY(-10rem);
+  }
+  100% {
+    transform: translateY(.5rem);
+  }
+}
+
+@keyframes show-overflow {
+  0% {
+    overflow: initial;
+    pointer-events: none;
+  }
+  50% {
+    overflow: hidden;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .inner-homecase-container {
+    margin-inline: 1rem;
+  }
+
+  .inner-homecase-card-data {
+    width: 230px;
+    padding: 1rem;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .inner-homecase-card-container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.5rem;
+  }
+
+  .inner-homecase-card-data {
+    width: 220px;
+    padding: 1rem;
+  }
+}
+
+@media screen and (min-width: 1120px) {
+
+  .inner-homecase-card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .inner-homecase-card-image {
+    width: 348px;
+  }
+  .inner-homecase-card-data {
+    width: 160px;
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .homecase-main-heading {
+    font-size: 11.8vw;
+    padding: 40px 0;
+  }
+
+  .inner-homecase-container {
+    margin-inline: 2rem;
+  }
+
+  .inner-homecase-card-data{
+    width: 200px;
+  }
+}
